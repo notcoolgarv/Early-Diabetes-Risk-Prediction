@@ -1,0 +1,301 @@
+gender,age,hypertension,heart_disease,smoking_history,bmi,HbA1c_level,blood_glucose_level,diabetes
+Male,48,1,0,never,27.3,4.2,116.0,0
+Female,68,0,0,former,25.7,5.5,63.0,0
+Male,18,0,0,current,20.3,5.8,94.0,0
+Female,52,0,0,former,30.4,5.1,115.0,0
+Female,38,0,0,never,25.0,5.8,146.0,0
+Female,33,0,0,ever,18.9,6.3,116.0,0
+Female,38,0,0,former,25.9,6.8,104.0,0
+Male,35,0,0,not current,25.6,5.8,142.0,0
+Male,28,1,0,current,23.8,6.5,137.0,0
+Female,18,0,0,unknown,32.1,6.5,119.0,0
+Female,18,1,0,unknown,30.4,6.2,134.0,0
+Female,52,0,0,current,19.2,6.0,80.0,0
+Male,53,0,0,ever,35.7,5.9,144.0,0
+Male,73,0,0,current,21.6,6.1,147.0,0
+Male,72,0,0,ever,35.9,6.3,118.0,0
+Female,46,0,0,current,27.5,4.7,103.0,0
+Male,59,0,0,former,25.3,7.1,111.0,0
+Male,53,0,0,current,25.8,5.4,115.0,0
+Female,39,0,0,current,30.9,5.8,124.0,0
+Male,56,0,0,never,26.6,4.9,120.0,0
+Female,63,0,0,not current,24.9,5.1,76.0,0
+Female,42,0,0,former,22.3,5.5,139.0,0
+Male,78,0,0,current,33.8,5.2,121.0,0
+Female,40,0,0,not current,30.3,6.6,126.0,0
+Female,41,0,0,former,31.1,5.7,126.0,0
+Male,46,0,0,former,26.7,6.2,94.0,0
+Female,69,1,0,never,21.1,4.8,127.0,0
+Female,29,1,0,ever,27.5,4.6,129.0,0
+Female,74,0,0,former,33.9,6.3,162.0,0
+Male,29,0,0,not current,26.9,6.1,117.0,0
+Male,71,1,0,never,36.4,5.9,125.0,0
+Female,40,0,0,never,29.2,6.5,130.0,0
+Male,46,0,0,former,20.2,5.4,126.0,0
+Male,54,0,0,not current,27.3,6.3,119.0,0
+Male,20,0,0,not current,32.7,6.4,114.0,0
+Female,47,0,0,unknown,22.1,6.1,109.0,0
+Female,57,0,0,unknown,27.6,6.0,124.0,0
+Male,59,0,1,unknown,26.2,6.2,160.0,0
+Female,72,1,0,former,29.2,6.0,102.0,1
+Male,60,0,0,current,26.2,5.6,122.0,0
+Male,76,0,0,unknown,22.3,6.1,155.0,0
+Male,26,1,1,unknown,21.6,7.3,90.0,0
+Female,56,0,0,not current,33.6,6.4,103.0,0
+Male,44,0,1,unknown,25.6,4.7,120.0,0
+Male,35,0,1,never,35.6,5.2,121.0,0
+Female,34,0,0,ever,27.8,6.5,109.0,0
+Male,25,1,0,former,24.0,6.3,117.0,0
+Female,72,0,0,former,32.9,6.9,145.0,1
+Male,74,0,0,unknown,27.2,6.0,106.0,0
+Female,71,1,0,never,20.8,5.5,87.0,0
+Male,22,0,1,former,25.9,5.6,120.0,0
+Male,64,1,0,current,27.8,6.3,113.0,0
+Female,21,0,0,ever,28.5,4.5,115.0,0
+Female,66,0,0,former,25.2,5.5,84.0,0
+Male,41,0,0,current,30.5,5.8,99.0,0
+Male,64,0,0,never,25.5,6.4,87.0,0
+Male,46,0,0,never,34.5,6.3,88.0,0
+Female,62,0,0,unknown,32.4,6.4,119.0,0
+Female,54,0,0,current,25.9,5.8,106.0,0
+Female,49,1,0,not current,32.4,6.3,125.0,0
+Female,66,1,0,never,29.1,6.5,174.0,0
+Female,58,0,0,current,29.2,5.4,108.0,0
+Male,76,1,1,current,28.5,5.3,141.0,0
+Male,39,1,0,never,23.0,5.0,142.0,0
+Female,77,0,1,former,32.5,5.9,109.0,0
+Male,18,0,0,ever,26.6,5.1,97.0,0
+Female,46,0,0,former,24.2,5.2,113.0,0
+Female,25,0,0,never,25.2,6.7,92.0,0
+Female,61,0,0,never,29.1,5.3,136.0,0
+Male,44,1,0,unknown,25.5,5.3,131.0,0
+Female,23,1,0,former,25.0,6.1,107.0,0
+Male,30,0,0,former,24.8,6.0,132.0,0
+Male,19,0,0,never,28.7,6.3,146.0,0
+Male,39,0,0,unknown,32.1,5.9,117.0,0
+Female,43,1,0,current,25.0,5.1,123.0,0
+Male,70,0,0,not current,24.7,5.9,128.0,0
+Male,67,0,0,ever,19.8,5.1,91.0,0
+Male,43,0,0,unknown,29.5,5.6,116.0,0
+Male,72,0,0,unknown,32.9,4.8,103.0,0
+Male,76,0,0,current,26.6,6.7,138.0,0
+Male,39,0,0,former,23.1,5.1,109.0,0
+Male,56,0,0,ever,27.3,6.7,109.0,0
+Male,61,0,0,not current,29.8,5.8,128.0,0
+Female,74,0,1,unknown,27.7,5.7,123.0,0
+Female,55,0,0,never,29.9,6.3,103.0,0
+Female,43,1,1,ever,29.9,7.5,145.0,0
+Male,22,0,0,unknown,31.3,6.6,115.0,0
+Female,47,0,0,ever,28.2,5.9,103.0,0
+Female,40,1,0,unknown,24.9,6.1,72.0,0
+Female,50,0,0,ever,28.8,5.6,131.0,0
+Female,40,0,0,unknown,26.6,6.4,108.0,0
+Female,52,1,0,unknown,36.9,5.6,144.0,0
+Male,28,1,0,ever,29.6,5.5,173.0,0
+Female,31,0,0,ever,25.0,6.2,140.0,0
+Male,53,0,0,not current,26.3,4.5,114.0,0
+Male,51,0,0,former,20.5,6.4,121.0,0
+Female,56,0,0,current,30.5,4.7,125.0,0
+Female,57,0,0,ever,28.8,6.2,144.0,0
+Male,66,0,0,former,35.5,6.3,118.0,1
+Female,34,0,0,not current,24.9,6.4,146.0,0
+Male,22,1,0,not current,26.0,5.2,134.0,0
+Male,41,0,0,not current,28.4,6.2,120.0,0
+Female,18,0,0,current,23.8,4.3,151.0,0
+Male,36,0,0,not current,27.1,6.2,146.0,0
+Female,27,0,0,never,24.6,4.9,135.0,0
+Female,24,0,0,ever,32.6,6.0,92.0,0
+Female,35,0,0,not current,28.4,5.8,114.0,0
+Female,20,0,1,never,39.2,5.5,168.0,0
+Male,32,0,0,current,28.4,3.8,111.0,0
+Male,64,0,0,current,25.7,7.2,137.0,0
+Male,20,0,0,never,30.0,6.0,127.0,0
+Male,49,0,0,current,27.8,5.7,130.0,0
+Female,26,0,0,current,26.2,6.1,92.0,0
+Female,31,0,1,never,23.1,5.6,97.0,0
+Female,46,0,0,ever,18.4,5.8,139.0,0
+Female,59,0,0,unknown,22.0,5.5,134.0,0
+Male,44,0,0,current,28.2,5.0,94.0,0
+Male,57,0,0,former,26.0,6.8,123.0,0
+Female,36,0,1,not current,34.6,6.3,129.0,0
+Male,38,0,0,current,33.8,5.8,145.0,0
+Male,41,1,0,former,26.6,6.2,130.0,0
+Female,73,0,0,former,25.9,7.4,165.0,0
+Male,46,0,0,not current,25.8,6.1,145.0,0
+Female,46,0,0,unknown,26.6,5.8,110.0,0
+Female,77,0,0,former,22.9,5.8,154.0,1
+Male,75,1,0,former,31.1,5.9,122.0,0
+Female,33,0,0,unknown,35.3,6.1,93.0,0
+Female,63,0,0,unknown,29.0,5.9,119.0,0
+Female,51,1,1,ever,28.2,6.0,102.0,0
+Male,18,0,0,ever,27.0,4.1,109.0,1
+Male,19,0,0,never,19.5,6.4,118.0,0
+Female,42,0,0,current,29.5,5.9,149.0,0
+Female,57,0,0,current,30.9,6.4,89.0,0
+Male,76,1,0,current,29.0,5.1,169.0,0
+Male,54,0,0,unknown,28.9,6.0,125.0,0
+Female,60,1,0,ever,24.5,4.4,164.0,0
+Female,65,0,0,not current,30.8,5.1,123.0,0
+Male,40,0,0,current,28.1,7.0,114.0,0
+Female,61,0,0,not current,32.0,5.4,129.0,0
+Female,19,0,0,former,28.1,5.3,117.0,0
+Female,38,0,0,never,34.5,5.4,123.0,0
+Male,26,1,0,unknown,28.0,6.0,146.0,0
+Male,41,0,1,never,24.8,5.7,118.0,0
+Male,64,0,0,former,24.0,5.6,99.0,0
+Female,69,0,0,current,34.7,6.5,94.0,0
+Male,79,0,0,former,26.3,6.7,107.0,0
+Male,45,0,0,not current,26.7,6.7,120.0,0
+Male,53,0,0,not current,25.5,6.1,89.0,0
+Male,32,0,0,former,27.5,6.0,101.0,0
+Male,40,0,0,current,32.8,6.7,128.0,0
+Male,70,1,0,former,27.6,6.6,91.0,0
+Female,43,0,0,current,30.7,5.5,128.0,0
+Female,71,0,0,current,26.9,6.6,144.0,0
+Male,79,0,0,current,25.9,4.7,87.0,0
+Male,73,0,0,ever,26.8,5.1,108.0,0
+Male,43,0,0,never,29.0,5.7,141.0,0
+Female,64,0,0,current,25.6,5.1,110.0,0
+Female,48,0,0,current,32.6,6.5,113.0,0
+Other,60,0,0,not current,21.6,6.6,129.0,0
+Male,30,0,0,never,33.1,6.5,120.0,0
+Male,75,0,0,ever,24.3,6.5,107.0,0
+Female,64,1,0,unknown,35.7,6.3,119.0,0
+Female,63,0,0,never,32.9,7.1,142.0,0
+Male,41,1,0,never,24.8,5.9,97.0,0
+Female,56,0,0,current,15.1,6.3,126.0,0
+Female,75,0,1,never,35.0,4.7,129.0,0
+Female,74,0,0,not current,26.3,5.3,133.0,0
+Female,77,1,0,never,31.3,5.7,115.0,0
+Male,42,0,0,former,24.5,5.7,72.0,0
+Male,40,0,0,never,28.8,6.1,127.0,0
+Male,45,0,0,ever,17.0,5.2,85.0,0
+Male,20,0,0,unknown,26.2,5.9,108.0,0
+Female,68,1,0,current,30.1,6.0,160.0,0
+Male,36,0,0,not current,26.7,5.3,97.0,0
+Female,61,0,0,not current,25.8,5.7,97.0,0
+Male,55,0,0,ever,28.3,4.5,111.0,0
+Male,35,0,0,ever,28.1,5.6,122.0,0
+Male,70,0,0,ever,28.1,7.4,126.0,0
+Male,35,0,0,former,26.7,6.1,127.0,0
+Female,22,0,0,ever,24.1,5.7,109.0,0
+Female,43,1,0,former,25.5,5.4,134.0,0
+Male,47,0,0,ever,23.1,6.2,119.0,0
+Female,29,0,0,former,30.1,5.4,92.0,0
+Male,55,0,0,not current,25.2,6.7,87.0,0
+Male,49,0,0,not current,28.0,5.7,114.0,0
+Male,76,0,0,never,28.6,5.4,89.0,0
+Male,21,0,0,unknown,29.9,6.2,124.0,0
+Male,48,0,1,never,33.0,5.3,113.0,0
+Female,31,0,0,unknown,31.5,6.7,86.0,0
+Female,23,1,0,unknown,34.7,5.5,99.0,0
+Male,74,1,0,current,23.3,5.8,108.0,0
+Male,57,0,0,current,30.0,6.2,131.0,0
+Male,18,0,0,ever,18.6,6.3,157.0,0
+Male,60,1,0,former,33.9,4.7,111.0,0
+Male,62,0,0,not current,27.6,7.7,127.0,0
+Female,74,0,0,unknown,26.6,6.7,73.0,0
+Female,33,0,0,former,32.3,4.5,112.0,0
+Male,78,1,0,unknown,25.1,4.8,78.0,0
+Female,71,0,1,not current,29.7,6.2,95.0,0
+Female,54,1,0,current,22.9,5.6,130.0,0
+Female,62,0,0,never,24.5,6.7,107.0,0
+Male,31,0,0,current,32.7,6.1,97.0,0
+Female,50,1,0,former,29.8,4.4,116.0,0
+Female,70,0,0,unknown,23.6,5.1,131.0,0
+Female,73,0,0,former,27.4,5.8,97.0,0
+Male,76,0,0,never,37.3,5.0,161.0,0
+Female,50,0,1,former,33.8,4.7,95.0,0
+Female,72,1,0,ever,27.1,5.9,110.0,0
+Female,29,0,0,unknown,30.2,5.4,126.0,0
+Male,61,0,0,former,32.6,4.8,124.0,0
+Female,19,0,0,former,25.7,6.0,117.0,0
+Female,50,0,0,current,25.1,6.1,101.0,0
+Male,57,0,0,unknown,29.1,5.9,104.0,0
+Female,24,0,0,former,26.7,6.9,112.0,0
+Male,66,0,0,never,30.0,5.7,155.0,0
+Other,21,1,0,never,31.8,4.9,158.0,0
+Female,56,1,0,ever,41.3,5.7,93.0,0
+Female,73,0,0,former,22.6,6.9,169.0,0
+Female,48,0,0,current,27.8,6.4,103.0,0
+Male,22,0,0,current,24.5,4.9,122.0,0
+Male,45,0,0,former,27.9,5.1,93.0,0
+Male,58,0,0,current,23.8,5.4,125.0,0
+Female,48,0,0,never,37.2,7.3,130.0,0
+Male,44,0,0,unknown,25.6,6.5,113.0,0
+Female,64,0,0,current,25.6,6.9,136.0,0
+Male,73,0,0,current,25.6,4.5,103.0,0
+Male,59,0,0,ever,20.5,5.4,102.0,0
+Male,72,0,0,ever,31.8,6.4,125.0,0
+Female,69,0,0,not current,19.8,7.2,144.0,0
+Female,44,0,1,never,25.9,7.1,69.0,0
+Female,45,1,0,never,29.8,5.7,144.0,0
+Male,43,1,0,unknown,26.6,4.4,107.0,0
+Female,20,0,0,current,13.4,5.4,91.0,0
+Male,39,0,0,unknown,31.0,4.7,137.0,0
+Female,62,0,0,never,31.7,5.1,130.0,0
+Female,38,0,0,never,21.6,5.0,131.0,0
+Male,28,0,0,unknown,24.0,6.1,124.0,0
+Female,67,0,1,unknown,26.1,6.2,148.0,0
+Female,51,0,0,current,30.3,6.9,141.0,0
+Male,55,0,0,unknown,24.7,5.9,93.0,0
+Female,62,0,0,not current,28.8,5.6,91.0,0
+Male,67,1,0,unknown,27.4,6.1,115.0,0
+Female,36,0,0,current,16.7,6.1,116.0,0
+Female,63,1,0,ever,29.9,4.5,118.0,0
+Male,35,0,0,unknown,29.3,6.7,120.0,0
+Female,73,0,0,ever,27.2,4.3,162.0,0
+Male,64,0,0,unknown,24.9,5.8,109.0,0
+Female,35,1,0,current,29.7,5.9,107.0,0
+Female,52,0,0,unknown,35.9,6.4,124.0,0
+Male,26,0,0,former,29.1,5.7,119.0,0
+Female,72,0,0,former,28.9,4.7,143.0,0
+Male,31,1,0,ever,29.7,6.6,103.0,0
+Female,65,0,0,not current,27.6,6.1,101.0,0
+Male,23,0,0,not current,31.6,6.1,93.0,0
+Male,40,0,1,unknown,26.5,5.2,109.0,0
+Female,58,0,0,never,23.2,6.5,131.0,0
+Female,69,0,0,former,27.3,5.9,133.0,0
+Female,36,0,0,former,32.8,4.9,137.0,0
+Female,19,0,0,current,21.1,5.9,123.0,0
+Male,63,1,0,former,23.2,5.5,126.0,0
+Other,71,0,0,never,30.3,7.0,110.0,0
+Male,50,0,0,former,23.2,5.4,80.0,0
+Male,70,1,0,ever,30.1,5.0,101.0,0
+Female,69,0,0,unknown,24.3,6.5,130.0,1
+Male,25,0,0,not current,32.6,5.8,131.0,0
+Male,22,1,0,not current,29.6,5.7,148.0,0
+Female,47,0,0,ever,19.6,4.9,90.0,0
+Male,30,0,1,ever,28.2,7.9,82.0,0
+Female,54,0,0,not current,33.5,6.3,115.0,0
+Female,18,0,0,never,25.0,6.3,127.0,0
+Male,55,0,0,former,36.3,6.5,131.0,1
+Male,20,0,0,ever,22.5,5.6,133.0,0
+Male,65,0,0,current,27.4,5.2,147.0,0
+Female,39,0,0,ever,33.7,6.6,131.0,0
+Male,40,0,0,former,24.5,5.6,99.0,0
+Male,27,0,1,former,32.4,5.3,130.0,0
+Male,48,0,0,current,32.2,5.0,105.0,0
+Female,40,1,0,not current,29.0,6.1,113.0,0
+Male,73,0,0,never,32.9,6.3,132.0,0
+Female,71,0,0,current,30.5,6.3,82.0,0
+Male,41,0,0,current,26.0,6.4,105.0,0
+Female,61,0,0,never,31.6,6.0,130.0,0
+Female,70,0,0,ever,22.7,5.3,107.0,0
+Male,28,0,0,not current,40.6,5.2,105.0,0
+Female,26,0,0,not current,34.3,5.9,155.0,0
+Male,29,0,0,ever,31.0,5.0,142.0,0
+Female,73,0,0,former,26.3,5.0,163.0,0
+Female,57,1,0,current,28.2,5.3,109.0,0
+Male,74,1,0,ever,26.8,5.4,137.0,0
+Male,21,0,1,not current,27.3,6.5,145.0,0
+Male,65,1,0,never,32.5,6.8,136.0,0
+Male,69,0,0,ever,29.4,4.4,101.0,0
+Male,25,0,0,former,30.0,5.7,134.0,0
+Male,66,0,0,ever,25.4,5.4,87.0,0
+Female,34,0,0,not current,24.8,6.2,89.0,0
+Male,24,0,0,ever,31.4,5.9,143.0,0
+Female,25,0,1,ever,35.9,5.9,127.0,0
+Male,31,0,0,current,30.9,5.4,128.0,0
+Male,34,0,0,former,28.4,7.3,104.0,0
+Female,78,0,1,former,26.8,5.4,117.0,0
