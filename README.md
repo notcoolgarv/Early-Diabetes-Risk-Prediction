@@ -14,7 +14,7 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 python scripts/ruchita_modeling.py       # Ruchita
 python scripts/garv_explainability.py    # Garv
-python scripts/aditya_baseline_and_app.py# Aditya
+python scripts/aditya_baseline_and_app.py # Aditya
 streamlit run scripts/app_streamlit.py   # Demo app
 ```
 
