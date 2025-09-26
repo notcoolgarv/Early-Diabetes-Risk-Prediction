@@ -1,0 +1,16 @@
+feature,importance
+num__age,0.18549976002510143
+num__hypertension,0.026215535294109554
+num__heart_disease,0.01383529326196062
+num__bmi,0.1282214280225603
+num__hba1c_level,0.34369739666200577
+num__blood_glucose_level,0.26800144670952697
+cat__gender_Female,0.002758606901997613
+cat__gender_Male,0.002989897274784438
+cat__gender_Other,1.0220885362236447e-05
+cat__smoking_history_No Info,0.01314701071577102
+cat__smoking_history_current,0.0026705489465493133
+cat__smoking_history_ever,0.0019727369344291305
+cat__smoking_history_former,0.005103146991172422
+cat__smoking_history_never,0.0033582313489840085
+cat__smoking_history_not current,0.0025187400256848776
